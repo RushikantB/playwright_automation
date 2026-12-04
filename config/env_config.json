@@ -1,5 +1,11 @@
 {
     "url": "https://opensource-demo.orangehrmlive.com/web/index.php/auth/login",
     "username": "Admin",
-    "password": "admin123"
+    "password": "admin123",
+    "browser": "chrome",
+    "headless": false,
+    "viewport": {
+        "width": 1920,
+        "height": 1080
+    }
 }

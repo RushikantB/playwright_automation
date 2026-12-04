@@ -1,0 +1,12 @@
+{
+    "choices": {
+        "user_role": {
+            "admin_role": "Admin",
+            "ess_role": "ESS"
+        },
+        "status": {
+            "enabled_status": "Enabled",
+            "disabled_status": "Disabled"
+        }
+    }
+}

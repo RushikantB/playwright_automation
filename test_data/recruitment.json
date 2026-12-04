@@ -1,0 +1,12 @@
+{
+    "choices": {
+        "job_title": {
+            "account_assistant": "Account Assistant",
+            "ess_role": "ESS"
+        },
+        "vacancy": {
+            "junior_account_assistant": "Junior Account Assistant",
+            "disabled_status": "Disabled"
+        }
+    }
+}
